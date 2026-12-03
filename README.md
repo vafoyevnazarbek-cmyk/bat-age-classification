@@ -32,38 +32,6 @@ Dockerfile, docker-compose.yml         Containerised app
 LICENSE                                MIT
 ```
 
-## Setup (local)
-```bash
-git clone https://github.com/vafoyevnazarbek-cmyk/bat-age-classification.git
-cd repo
-python -m venv .venv
-source .venv/bin/activate            # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-```
-
-### Run the Streamlit app
-```bash
-streamlit run streamlit_app.py
-```
-Open http://localhost:8501.
-
-### Run the notebook
-```bash
-pip install -r requirements-dev.txt
-jupyter lab ML_CW1_bat_age_classification.ipynb   # run all cells (about 5 minutes: GridSearchCV)
-```
-The notebook saves `models/best_model.joblib` and `models/test_metrics.csv`, which the app reads.
-
-### Run the tests
-```bash
-pip install -r requirements-dev.txt
-pytest -q
-```
-
-### Run with Docker
-```bash
-docker compose up --build        # then open http://localhost:8501
-```
 
 ## Method summary
 | Step | Choice |
@@ -76,10 +44,6 @@ docker compose up --build        # then open http://localhost:8501
 | Tuning | `GridSearchCV`, 3-fold `StratifiedKFold`, scoring = F1, training set only |
 | Selection | highest validation F1 (ties broken by PR-AUC); test set used once |
 
-## Deploy on Streamlit Community Cloud
-1. Push this repository to GitHub (public).
-2. Go to https://share.streamlit.io, sign in with GitHub, click **Create app**.
-3. Select the repository and branch, set the main file to `streamlit_app.py`, choose Python 3.12 under *Advanced settings*, and deploy.
 
 ## Licence
 MIT (see `LICENSE`). The dataset has its own licence on Dryad.
