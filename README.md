@@ -3,7 +3,7 @@
 Coursework 1 for **6COSC017C Machine Learning and Data Analytics**. An end-to-end supervised-learning project:
 EDA, preprocessing, four tuned classifiers, evaluation, and an interactive multi-page Streamlit app.
 
-**Live app:** `<paste your Streamlit Community Cloud URL here>`
+**Live app:** `(https://bat-age-classification-machine-learning.streamlit.app/)`
 
 ## Problem
 Can the age class (adult / juvenile) of a captured bat be predicted from body measurements and capture context?
