@@ -34,8 +34,8 @@ LICENSE                                MIT
 
 ## Setup (local)
 ```bash
-git clone <your-repo-url>
-cd <repo-folder>
+git clone https://github.com/vafoyevnazarbek-cmyk/bat-age-classification.git
+cd repo
 python -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
