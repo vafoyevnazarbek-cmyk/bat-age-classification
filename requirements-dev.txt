@@ -1,0 +1,6 @@
+-r requirements.txt
+# Needed to run the notebook and the tests
+jupyterlab
+nbconvert
+ipykernel
+pytest
